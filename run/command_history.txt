@@ -1,0 +1,50 @@
+/give Player839 morningstar:netherite_fence
+/summon tnt
+/time set day
+/playsound morningstar:morning_star
+/time set night
+/give Player492 morningstar:netherite_lantern
+/advancement grant Player728 everything
+/time set day
+/tp ~ ~10 ~
+/effect clear Player151
+/tp ~ ~10 ~
+/effect clear Player151
+/tp ~ ~10 ~
+/effect clear Player151
+/effect clear Player34
+/tp ~ ~10 ~
+/enchant Player37 morningstar:thundering
+/summon minecraft:iron_golem
+/enchant Player37 morningstar:thundering
+/summon minecraft:axolotl
+/summon minecraft:pig
+/summon minecraft:mooshroom
+/summon warden
+/enchant Player165 minecraft:sharpness 5
+/summon warden
+/enchant Player165 morningstar:thundering 3
+/summon warden
+/enchant Player165 morningstar:thundering 3
+/enchant Player165 minecraft:wind_burst 3
+/summon warden
+/time set day
+/playsound morningstar:netherite_fence_gate_open
+/playsound morningstar:netherite_fence_gate_close
+/playsound morningstar:netherite_fence_gate_open
+/playsound morningstar:netherite_fence_gate_close
+/effect clear @a^
+/effect clear @a minecraft:health_boost
+/tp @a ~ ~20 ~
+/tp @a ~ ~5 ~
+/tp @a ~ ~4 ~
+/effect clear @a minecraft:health_boost
+/tp @a ~ ~20 ~
+/tp @a ~ ~5 ~
+/tp @a ~ ~4 ~
+/time set day
+/time set night
+/time set day
+/clear
+/time set night
+/enchant Player413 minecraft:efficiency 5

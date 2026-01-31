@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "morningstar:netherite_bars": 2
+    },
+    "minecraft:picked_up": {
+      "morningstar:netherite_bars": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2554,
+      "minecraft:walk_one_cm": 2588,
+      "minecraft:total_world_time": 4690,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 2554,
+      "minecraft:time_since_death": 2554
+    },
+    "minecraft:used": {
+      "minecraft:golden_pickaxe": 1,
+      "minecraft:diamond_pickaxe": 1,
+      "morningstar:netherite_bars": 15,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:netherite_pickaxe": 1
+    }
+  },
+  "DataVersion": 4671
+}

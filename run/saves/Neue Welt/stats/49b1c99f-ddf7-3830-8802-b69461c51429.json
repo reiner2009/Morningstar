@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 7351,
+      "minecraft:walk_one_cm": 10952,
+      "minecraft:leave_game": 2,
+      "minecraft:walk_under_water_one_cm": 1163,
+      "minecraft:play_time": 7351,
+      "minecraft:jump": 17,
+      "minecraft:time_since_death": 7351,
+      "minecraft:sprint_one_cm": 61,
+      "minecraft:total_world_time": 8481,
+      "minecraft:fly_one_cm": 13548,
+      "minecraft:crouch_one_cm": 187,
+      "minecraft:walk_on_water_one_cm": 252,
+      "minecraft:sneak_time": 111
+    },
+    "minecraft:picked_up": {
+      "morningstar:netherite_lantern": 1
+    },
+    "minecraft:used": {
+      "morningstar:netherite_fence": 18,
+      "morningstar:netherite_lantern": 5,
+      "morningstar:netherite_chain": 8
+    }
+  },
+  "DataVersion": 4671
+}

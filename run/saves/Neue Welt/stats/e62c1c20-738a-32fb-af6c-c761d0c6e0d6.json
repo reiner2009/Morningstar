@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 199,
+      "minecraft:total_world_time": 215,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 199,
+      "minecraft:time_since_death": 199
+    },
+    "minecraft:used": {
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:crafted": {
+      "morningstar:netherite_bricks": 14
+    }
+  },
+  "DataVersion": 4671
+}

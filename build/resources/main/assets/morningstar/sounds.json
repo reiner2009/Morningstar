@@ -1,0 +1,29 @@
+{
+  "morning_star": {
+    "category": "record",
+    "sounds": [
+      {
+        "name": "morningstar:morning_star",
+        "stream": true
+      }
+    ]
+  },
+  "netherite_fence_gate_open": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "morningstar:netherite_fence_gate_open",
+        "stream": false
+      }
+    ]
+  },
+  "netherite_fence_gate_close": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "morningstar:netherite_fence_gate_close",
+        "stream": false
+      }
+    ]
+  }
+}   

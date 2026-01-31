@@ -1,0 +1,23 @@
+{
+	"item.morningstar.wood_morning_star": "Holzmorgenstern",
+	"item.morningstar.stone_morning_star": "Steinmorgenstern",
+	"item.morningstar.gold_morning_star": "Goldmorgenstern",
+	"item.morningstar.copper_morning_star": "Kupfermorgenstern",
+	"item.morningstar.iron_morning_star": "Eisenmorgenstern",
+	"item.morningstar.diamond_morning_star": "Diamantmorgenstern",
+	"item.morningstar.netherite_morning_star": "Netheritmorgenstern",
+	"item.morningstar.netherite_chain": "Netheritkette",
+	"item.morningstar.netherite_nugget": "Netheritklumpen",
+	"item.morningstar.netherite_lantern": "Netheritlaterne",
+	"item.morningstar.netherite_stick": "Netheritstock",
+	"item.morningstar.netherite_fence": "Netheritzaun",
+	"item.morningstar.netherite_fence_gate": "Netheritzauntor",
+	"item.morningstar.morning_star_music_disc": "Schallplatte",
+	"block.morningstar.netherite_lantern": "Netheritlaterne",
+	"block.morningstar.netherite_chain": "Netheritkette",
+	"block.morningstar.netherite_fence": "Netheritzaun",
+	"block.morningstar.netherite_fence_gate": "Netheritzauntor",
+	"jukebox_song.morningstar.morning_star": "Morgenstern",
+    "block.morningstar.netherite_bars": "Netheritgitter",
+    "block.morningstar.netherite_bricks": "Netheritziegel"
+}

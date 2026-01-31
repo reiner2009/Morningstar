@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "morningstar:netherite_bars": 24
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1190,
+      "minecraft:walk_one_cm": 5750,
+      "minecraft:total_world_time": 1201,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 377,
+      "minecraft:play_time": 1190,
+      "minecraft:jump": 2,
+      "minecraft:time_since_death": 1190
+    }
+  },
+  "DataVersion": 4671
+}

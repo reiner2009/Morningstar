@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone": 2,
+      "morningstar:netherite_bricks": 81,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:crafting_table": 1,
+      "morningstar:netherite_fence_gate": 1,
+      "minecraft:iron_pickaxe": 1,
+      "morningstar:netherite_lantern": 4
+    },
+    "minecraft:mined": {
+      "morningstar:netherite_bricks": 1
+    },
+    "minecraft:picked_up": {
+      "morningstar:netherite_bricks": 1,
+      "morningstar:netherite_lantern": 3
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 6087,
+      "minecraft:walk_one_cm": 7050,
+      "minecraft:total_world_time": 6533,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1220,
+      "minecraft:crouch_one_cm": 2007,
+      "minecraft:sneak_time": 972,
+      "minecraft:play_time": 6087,
+      "minecraft:jump": 28,
+      "minecraft:time_since_death": 6087
+    },
+    "minecraft:crafted": {
+      "morningstar:netherite_bricks": 128
+    }
+  },
+  "DataVersion": 4671
+}

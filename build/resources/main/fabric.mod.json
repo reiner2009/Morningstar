@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "morningstar",
+  "version": "2.1",
+  "name": "morningstar",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/morningstar/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "de.reiner.morningstar.client.MorningstarClient"
+    ],
+    "main": [
+      "de.reiner.morningstar.Morningstar"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11"
+  }
+}

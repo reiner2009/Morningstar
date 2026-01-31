@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "netherite_bars",
+  "key": {
+    "#": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 64,
+    "id": "morningstar:netherite_bars"
+  }
+}

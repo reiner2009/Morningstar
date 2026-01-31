@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " C ",
+    " S "
+  ],
+  "key": {
+    "B": "minecraft:iron_block",
+    "C": "morningstar:netherite_chain",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "morningstar:iron_morning_star",
+    "count": 1
+  }
+}

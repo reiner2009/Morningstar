@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 6607,
+      "minecraft:walk_one_cm": 21422,
+      "minecraft:total_world_time": 6623,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 8503,
+      "minecraft:crouch_one_cm": 142,
+      "minecraft:sneak_time": 56,
+      "minecraft:play_time": 6607,
+      "minecraft:jump": 59,
+      "minecraft:time_since_death": 6607
+    },
+    "minecraft:crafted": {
+      "morningstar:netherite_bars": 64
+    },
+    "minecraft:used": {
+      "minecraft:netherite_block": 87,
+      "minecraft:crafting_table": 1,
+      "morningstar:netherite_fence_gate": 6,
+      "morningstar:netherite_bars": 55,
+      "morningstar:netherite_fence": 2,
+      "morningstar:netherite_lantern": 4
+    }
+  },
+  "DataVersion": 4671
+}

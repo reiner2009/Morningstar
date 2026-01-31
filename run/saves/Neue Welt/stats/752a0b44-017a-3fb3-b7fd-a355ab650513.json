@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "morningstar:netherite_fence_gate": 2,
+      "morningstar:netherite_fence": 54,
+      "morningstar:netherite_lantern": 7,
+      "morningstar:netherite_chain": 7
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3376,
+      "minecraft:walk_one_cm": 10770,
+      "minecraft:total_world_time": 3398,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 10238,
+      "minecraft:sneak_time": 34,
+      "minecraft:play_time": 3376,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 3376
+    }
+  },
+  "DataVersion": 4671
+}

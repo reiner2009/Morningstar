@@ -1,0 +1,11 @@
+{
+    "replace": false,
+    "values": [
+        "morningstar:netherite_chain",
+        "morningstar:netherite_lantern",
+        "morningstar:netherite_fence",
+        "morningstar:netherite_fence_gate",
+        "morningstar:netherite_bars",
+        "morningstar:netherite_bricks"
+    ]
+}

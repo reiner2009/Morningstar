@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "jukebox_song.morningstar.morning_star"
+  },
+  "length_in_seconds": 209.0,
+  "sound_event": "morningstar:morning_star"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": "minecraft:diamond_block",
+    "B": [
+      "morningstar:netherite_chain"
+    ],
+    "C": [
+      "minecraft:stick"
+    ]
+  },
+  "result": {
+    "id": "morningstar:diamond_morning_star",
+    "count": 1
+  }
+}

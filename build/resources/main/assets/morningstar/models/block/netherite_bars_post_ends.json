@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_post_ends",
+  "textures": {
+    "bars": "morningstar:block/netherite_bars",
+    "edge": "morningstar:block/netherite_bars"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": "minecraft:copper_block",
+    "B": [
+      "morningstar:netherite_chain"
+    ],
+    "C": [
+      "minecraft:stick"
+    ]
+  },
+  "base": "morningstar:diamond_morning_star",
+  "addition": "minecraft:netherite_ingot",
+  "template": [
+    "minecraft:netherite_upgrade_smithing_template"
+  ],
+  "result": {
+    "id": "morningstar:copper_morning_star",
+    "count": 1
+  }
+}
